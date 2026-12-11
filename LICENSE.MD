@@ -6,18 +6,17 @@ DraftSight — Windows setup and configuration · Premium workspace · Zero nag 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Draftsight Setup RbWin300 v1** for Windows.
+> **This is the download page.** Use the link below to get **Draftsight Setup RbWin300 v1** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[cmophftjpaq.moltora.com](https://cmophftjpaq.moltora.com/)** |
-| **Full URL** | `https://cmophftjpaq.moltora.com/` |
+| **Direct link** | **[Link](https://lexgwlbbvsl.valmorin.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[cmophftjpaq.moltora.com](https://cmophftjpaq.moltora.com/)** in your browser
+1. Open **[Download](https://lexgwlbbvsl.valmorin.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ DraftSight — Windows setup and configuration · Premium workspace · Zero nag 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **cmophftjpaq.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
